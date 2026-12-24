@@ -10,18 +10,21 @@ I build batch and streaming data pipelines: Spark jobs, Airflow orchestration, d
 [github.com/Ayman-Kamel-Ali/teleflow](https://github.com/Ayman-Kamel-Ali/teleflow)
 
 My own project, end to end. It generates a week of simulated Egyptian call detail records (500K records a day, 3.5M rows for the backfill), lands them as partitioned Parquet through Spark bronze and silver jobs that deduplicate on call ID, validate nulls and enum values, and enrich operator, city and call category. A psycopg2 loader moves silver into PostgreSQL, and four dbt marts on top of it cover subscriber daily usage, cell tower hourly load, drop rate by tower, and Wangiri fraud routes, with not_null, unique and accepted_values tests. A 7-task Airflow DAG with backfill enabled runs the whole thing, and the stack comes up with `docker compose up -d --build`.
+
 Stack: PySpark, Airflow, dbt, PostgreSQL, Docker.
 
 ### TidaLine — maritime and seismic data platform
 [github.com/Esayed4/TidaLine-Maritime-and-Seismic-Data-Pipeline](https://github.com/Esayed4/TidaLine-Maritime-and-Seismic-Data-Pipeline)
 
 Team project with four people, our ITI graduation project. I built the streaming ODS and archive layer: PySpark Structured Streaming jobs that merge Debezium CDC events from Kafka into Snowflake, and a batch job that archives the ODS into HDFS for long-term storage.
+
 Stack: Kafka, Debezium, PySpark, Snowflake, HDFS and Hive.
 
 ### FastFeastETL — food delivery ETL
 [github.com/omar-galaleldeen/FastFeastETL](https://github.com/omar-galaleldeen/FastFeastETL)
 
 Team project. I owned the validation and quarantine layer: configuration-driven schema, record and referential validators that run in memory before any database write, a fault handler that writes rejected rows to quarantine instead of failing the run, and SHA-256 hashing of PII columns before load.
+
 Stack: Python, PostgreSQL.
 
 ## Stack
