@@ -14,14 +14,14 @@ My own project, end to end. It generates a week of simulated Egyptian call detai
 Stack: PySpark, Airflow, dbt, PostgreSQL, Docker.
 
 ### TidaLine — maritime and seismic data platform
-[github.com/Esayed4/TidaLine-Maritime-and-Seismic-Data-Pipeline](https://github.com/Esayed4/TidaLine-Maritime-and-Seismic-Data-Pipeline)
+[github.com/Ayman-Kamel-Ali/TidaLine-Maritime-and-Seismic-Data-Pipeline](https://github.com/Ayman-Kamel-Ali/TidaLine-Maritime-and-Seismic-Data-Pipeline)
 
 Team project with four people, our ITI graduation project. I built the streaming ODS and archive layer: PySpark Structured Streaming jobs that merge Debezium CDC events from Kafka into Snowflake, and a batch job that archives the ODS into HDFS for long-term storage.
 
 Stack: Kafka, Debezium, PySpark, Snowflake, HDFS and Hive.
 
 ### FastFeastETL — food delivery ETL
-[github.com/omar-galaleldeen/FastFeastETL](https://github.com/omar-galaleldeen/FastFeastETL)
+[github.com/Ayman-Kamel-Ali/FastFeastETL](https://github.com/Ayman-Kamel-Ali/FastFeastETL)
 
 Team project. I owned the validation and quarantine layer: configuration-driven schema, record and referential validators that run in memory before any database write, a fault handler that writes rejected rows to quarantine instead of failing the run, and SHA-256 hashing of PII columns before load.
 
