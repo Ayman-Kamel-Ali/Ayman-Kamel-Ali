@@ -22,6 +22,7 @@ AWS and Microsoft certified data engineer. I build batch and streaming pipelines
 - Microsoft Certified: Fabric Data Engineer Associate (DP-700), February 2026
 - AWS Certified Cloud Practitioner (CLF-C02), January 2026
 - Astronomer Certification for Apache Airflow, December 2025
+- McKinsey Forward Program – McKinsey & Company, July 2025
 
 ## Contact
 
